@@ -1,0 +1,5 @@
+# Optional: Vocal separation models
+demucs>=4.1.0
+soundfile
+torch>=2.9
+torchaudio>=2.9
